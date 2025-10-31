@@ -1,0 +1,13 @@
+.env
+figures/
+vector_db/
+knowledge_db/
+model/
+database/text_summary_readme.py
+database/test_get_all_repo.py
+database/test.ipynb
+llm/test.ipynb
+serve/test.ipynb
+qa_chain/testQA.ipynb
+qa_chain/testChatQA.ipynb
+qa_chain/evalQA.ipynb
